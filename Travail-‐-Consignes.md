@@ -10,6 +10,7 @@ Concrètement, vous allez partir de 1, 2 ou 3 ODD (vus en classe), vous pouvez c
 [ODD Entreprises (globalcompact-france.org)](https://www.globalcompact-france.org/images/un_global_compact/page_odd/Liste_des_17_ODD_et_169_cibles_-_web.pdf)
 
 Vous déterminez les besoins (minimum 3 besoins) liés à cet ODD ou à ces ODD dans notre société occidentale/ Belgique ou même au niveau local. 
+
 Repérez des groupes cibles (larges)
 
 Proposez des solutions (sans être technique) qui pourraient donner lieu à des projets concrets. Minimum deux projets.
